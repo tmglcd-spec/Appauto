@@ -1,4 +1,4 @@
-import pyromod.listen
+from pyromod import listen
 from config import Config
 from pyrogram import Client, idle
 import asyncio
