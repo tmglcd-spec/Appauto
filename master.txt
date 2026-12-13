@@ -1,6 +1,7 @@
 xmltodict 
 requests 
 pycryptodome
+pyrodome
 aiofiles
 aiohttp
 TgCrypto==1.2.5
